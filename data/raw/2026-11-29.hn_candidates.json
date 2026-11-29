@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "PocketBase has moved off GitHub",
+    "points": 81,
+    "num_comments": 38,
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "hn_url": "https://news.ycombinator.com/item?id=50682659",
+    "created_at": "2026-11-28T22:12:15+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Audible removes download option for purchased audiobooks",
+    "points": 1007,
+    "num_comments": 406,
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "hn_url": "https://news.ycombinator.com/item?id=50676723",
+    "created_at": "2026-11-28T11:51:27+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "points": 220,
+    "num_comments": 91,
+    "url": "https://tinysfo.com/",
+    "hn_url": "https://news.ycombinator.com/item?id=50681616",
+    "created_at": "2026-11-28T20:19:37+00:00",
+    "story_text": "Hey all!<p>For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.<p>I welcome feedback, and hope you have fun exploring!!",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "points": 887,
+    "num_comments": 335,
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50676390",
+    "created_at": "2026-11-28T10:37:40+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Computer Disease (2020)",
+    "points": 181,
+    "num_comments": 68,
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "hn_url": "https://news.ycombinator.com/item?id=50679708",
+    "created_at": "2026-11-28T17:12:25+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+    "points": 141,
+    "num_comments": 82,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "hn_url": "https://news.ycombinator.com/item?id=50680175",
+    "created_at": "2026-11-28T17:53:53+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "points": 570,
+    "num_comments": 223,
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "hn_url": "https://news.ycombinator.com/item?id=50678901",
+    "created_at": "2026-11-28T15:55:54+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Gmail \"Send as\" ends January 2027",
+    "points": 216,
+    "num_comments": 154,
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "hn_url": "https://news.ycombinator.com/item?id=50681509",
+    "created_at": "2026-11-28T20:07:37+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+    "points": 10,
+    "num_comments": 1,
+    "url": "https://github.com/Zabaca/peat",
+    "hn_url": "https://news.ycombinator.com/item?id=50682897",
+    "created_at": "2026-11-28T22:39:20+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+    "points": 20,
+    "num_comments": 15,
+    "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50681878",
+    "created_at": "2026-11-28T20:47:38+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Archive95, an independent archive of the early web",
+    "points": 23,
+    "num_comments": 4,
+    "url": "https://archive95.net/",
+    "hn_url": "https://news.ycombinator.com/item?id=50682132",
+    "created_at": "2026-11-28T21:17:51+00:00",
+    "story_text": "Hi, my name is Ian and I&#x27;m the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.<p>While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web&#x27;s formative years that were either overlooked by the Wayback Machine, or predate the collection entirely.<p>The website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven&#x27;t managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know, <a href=\"http:&#x2F;&#x2F;www.floodgap.com&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;www.floodgap.com&#x2F;</a> is the only other website capable of this.<p>I have been continuously iterating upon Archive95 since 2021, and I feel like I&#x27;ve finally achieved a solid foundation this past year. My ultimate goals with this project are to improve our collective understanding of the web&#x27;s early days (especially the pre-1996 era, which has historically suffered preservation-wise), and to function as a viable companion&#x2F;backup option to the Wayback Machine.<p>More information about the project and its data sources can be found at the website. The web server is open-source on GitHub and the full dataset is freely available to download on the Internet Archive (it&#x27;s only a few gigabytes).<p>I hope you all will find Archive95 to be an interesting and maybe even useful project. I plan on expanding the archive well into the future; I have a large enough backlog to push it past the million mark.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "points": 250,
+    "num_comments": 82,
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "hn_url": "https://news.ycombinator.com/item?id=50676752",
+    "created_at": "2026-11-28T11:57:04+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Language Modeling Is Compression [pdf]",
+    "points": 59,
+    "num_comments": 11,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "hn_url": "https://news.ycombinator.com/item?id=50681474",
+    "created_at": "2026-11-28T20:03:12+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+    "points": 20,
+    "num_comments": 16,
+    "url": "https://trost.co/venndetta/",
+    "hn_url": "https://news.ycombinator.com/item?id=50682432",
+    "created_at": "2026-11-28T21:47:13+00:00",
+    "story_text": "Hi HN - I made a small daily puzzle&#x2F;trivia&#x2F;real-world knowledge game where you have to drag the Venn diagram to match the data. It&#x27;s a test of your intuition about real-world stats and data! Please check it out:<p><a href=\"https:&#x2F;&#x2F;trost.co&#x2F;venndetta&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;trost.co&#x2F;venndetta&#x2F;</a><p>Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts.<p>Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes.<p>There are 4 new puzzles launched every day, and after the day&#x27;s set you can play past puzzles in the archive. Progress stays in your browser.<p>Candidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent.<p>Feedback welcome!",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Leaked Rosstat data reveals 500k Russian war dead",
+    "points": 43,
+    "num_comments": 10,
+    "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+    "hn_url": "https://news.ycombinator.com/item?id=50682862",
+    "created_at": "2026-11-28T22:36:06+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Farewell",
+    "points": 994,
+    "num_comments": 405,
+    "url": "https://github.com/p-e-w/heretic/issues/601",
+    "hn_url": "https://news.ycombinator.com/item?id=50676672",
+    "created_at": "2026-11-28T11:42:26+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Physics Breakthrough Simulator",
+    "points": 147,
+    "num_comments": 58,
+    "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "hn_url": "https://news.ycombinator.com/item?id=50678273",
+    "created_at": "2026-11-28T14:52:45+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Pippin – Message your agents from any device",
+    "points": 12,
+    "num_comments": 7,
+    "url": "https://pippin.chat",
+    "hn_url": "https://news.ycombinator.com/item?id=50680411",
+    "created_at": "2026-11-28T18:17:58+00:00",
+    "story_text": "Hi guys,<p>Made a quick way of messaging your agents when you&#x27;re out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone&#x2F;tablet.<p>It&#x27;s free, no account is needed and it&#x27;s end-to-end encrypted.<p>Let me know if you have any issues or questions.<p>Thanks,\nChris",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Diablo II",
+    "points": 238,
+    "num_comments": 90,
+    "url": "https://www.filfre.net/2026/11/diablo-ii/",
+    "hn_url": "https://news.ycombinator.com/item?id=50676199",
+    "created_at": "2026-11-28T09:54:19+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "points": 93,
+    "num_comments": 75,
+    "url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "hn_url": "https://news.ycombinator.com/item?id=50677861",
+    "created_at": "2026-11-28T14:09:39+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
