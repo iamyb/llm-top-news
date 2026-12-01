@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+    "points": 165,
+    "num_comments": 92,
+    "url": "https://cirg.org/statements/1/?dedupe",
+    "hn_url": "https://news.ycombinator.com/item?id=50707834",
+    "created_at": "2026-11-30T22:55:32+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "points": 92,
+    "num_comments": 31,
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "hn_url": "https://news.ycombinator.com/item?id=50707904",
+    "created_at": "2026-11-30T23:00:42+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "points": 257,
+    "num_comments": 98,
+    "url": "https://www.crowdgpt.net/",
+    "hn_url": "https://news.ycombinator.com/item?id=50705136",
+    "created_at": "2026-11-30T19:48:01+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Best Buy will officially sell physical media in stores again",
+    "points": 35,
+    "num_comments": 9,
+    "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+    "hn_url": "https://news.ycombinator.com/item?id=50707866",
+    "created_at": "2026-11-30T22:58:26+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "points": 493,
+    "num_comments": 685,
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "hn_url": "https://news.ycombinator.com/item?id=50701252",
+    "created_at": "2026-11-30T15:41:36+00:00",
+    "story_text": "See also \n<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic...</a><p><a href=\"https:&#x2F;&#x2F;scottaaronson.blog&#x2F;?p=10405\" rel=\"nofollow\">https:&#x2F;&#x2F;scottaaronson.blog&#x2F;?p=10405</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Opus 5.5 is the most condescending model",
+    "points": 36,
+    "num_comments": 26,
+    "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+    "hn_url": "https://news.ycombinator.com/item?id=50707829",
+    "created_at": "2026-11-30T22:54:47+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Usb2shell: Root on Linux from a USB Plug-In",
+    "points": 83,
+    "num_comments": 21,
+    "url": "https://usb2shell.com/",
+    "hn_url": "https://news.ycombinator.com/item?id=50706614",
+    "created_at": "2026-11-30T21:26:04+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "points": 767,
+    "num_comments": 383,
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "hn_url": "https://news.ycombinator.com/item?id=50698903",
+    "created_at": "2026-11-30T12:24:47+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "ItaliaCiv",
+    "points": 35,
+    "num_comments": 2,
+    "url": "https://italiaciv.it/",
+    "hn_url": "https://news.ycombinator.com/item?id=50707363",
+    "created_at": "2026-11-30T22:18:48+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "points": 469,
+    "num_comments": 151,
+    "url": "https://weights-as-code.pages.dev/",
+    "hn_url": "https://news.ycombinator.com/item?id=50699217",
+    "created_at": "2026-11-30T13:00:19+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "We Must Pace the Frontier, Part 2",
+    "points": 332,
+    "num_comments": 634,
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "hn_url": "https://news.ycombinator.com/item?id=50699609",
+    "created_at": "2026-11-30T13:35:52+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-models-safety-concerns\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-model...</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "People must remain in control of the future",
+    "points": 111,
+    "num_comments": 161,
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "hn_url": "https://news.ycombinator.com/item?id=50704063",
+    "created_at": "2026-11-30T18:49:06+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Behringer shuts down its German development center after 37 Years",
+    "points": 202,
+    "num_comments": 111,
+    "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50705876",
+    "created_at": "2026-11-30T20:35:08+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+    "points": 71,
+    "num_comments": 26,
+    "url": "https://devicedaw.github.io/",
+    "hn_url": "https://news.ycombinator.com/item?id=50704595",
+    "created_at": "2026-11-30T19:18:14+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+    "points": 136,
+    "num_comments": 53,
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "hn_url": "https://news.ycombinator.com/item?id=50701430",
+    "created_at": "2026-11-30T15:52:05+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "A 5090 has more transistors than existed on the planet in 1972",
+    "points": 302,
+    "num_comments": 138,
+    "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+    "hn_url": "https://news.ycombinator.com/item?id=50703799",
+    "created_at": "2026-11-30T18:28:15+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+    "points": 70,
+    "num_comments": 17,
+    "url": "https://github.com/maam00/fujikit",
+    "hn_url": "https://news.ycombinator.com/item?id=50703504",
+    "created_at": "2026-11-30T18:08:05+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Writing a paper is no longer a signal",
+    "points": 116,
+    "num_comments": 111,
+    "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+    "hn_url": "https://news.ycombinator.com/item?id=50706635",
+    "created_at": "2026-11-30T21:27:13+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Roc version 0.1.0, eight years in the making",
+    "points": 427,
+    "num_comments": 112,
+    "url": "https://rtfeldman.com/roc-0.1.0",
+    "hn_url": "https://news.ycombinator.com/item?id=50698834",
+    "created_at": "2026-11-30T12:15:41+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+    "points": 349,
+    "num_comments": 104,
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+    "hn_url": "https://news.ycombinator.com/item?id=50704546",
+    "created_at": "2026-11-30T19:15:22+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
