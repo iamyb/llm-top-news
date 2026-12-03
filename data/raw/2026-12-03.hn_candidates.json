@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "NSA advises immediate transition to post-quantum cryptography",
+    "points": 2235,
+    "num_comments": 1099,
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "hn_url": "https://news.ycombinator.com/item?id=50730738",
+    "created_at": "2026-12-02T15:52:27+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "points": 789,
+    "num_comments": 171,
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50736464",
+    "created_at": "2026-12-02T21:26:00+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Task Force Realizing AI's Promise for All Americans",
+    "points": 14,
+    "num_comments": 6,
+    "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
+    "hn_url": "https://news.ycombinator.com/item?id=50742821",
+    "created_at": "2026-12-03T08:58:41+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Anatomy of an AI Kill Chain",
+    "points": 22,
+    "num_comments": 7,
+    "url": "https://ai-killchain.airwars.org",
+    "hn_url": "https://news.ycombinator.com/item?id=50742477",
+    "created_at": "2026-12-03T08:18:38+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "What to Make of the NSA Advisory",
+    "points": 891,
+    "num_comments": 249,
+    "url": "https://words.filippo.io/nsa-advisory/",
+    "hn_url": "https://news.ycombinator.com/item?id=50734452",
+    "created_at": "2026-12-02T19:24:41+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Agent harnesses need their eBPF",
+    "points": 150,
+    "num_comments": 31,
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "hn_url": "https://news.ycombinator.com/item?id=50740535",
+    "created_at": "2026-12-03T03:55:54+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The end of freelance web development",
+    "points": 499,
+    "num_comments": 424,
+    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+    "hn_url": "https://news.ycombinator.com/item?id=50732864",
+    "created_at": "2026-12-02T18:00:41+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Nvidia partners with SpaceX to launch datacenters into space",
+    "points": 457,
+    "num_comments": 1251,
+    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+    "hn_url": "https://news.ycombinator.com/item?id=50730556",
+    "created_at": "2026-12-02T15:41:51+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "points": 323,
+    "num_comments": 248,
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "hn_url": "https://news.ycombinator.com/item?id=50740554",
+    "created_at": "2026-12-03T03:58:00+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "After a year of tinkering, my factory is finally running smoothly",
+    "points": 212,
+    "num_comments": 279,
+    "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+    "hn_url": "https://news.ycombinator.com/item?id=50736864",
+    "created_at": "2026-12-02T21:52:43+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Why the NSA Wants You to Hurry",
+    "points": 63,
+    "num_comments": 28,
+    "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+    "hn_url": "https://news.ycombinator.com/item?id=50739205",
+    "created_at": "2026-12-03T01:07:42+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+    "points": 25,
+    "num_comments": 15,
+    "url": "https://github.com/dellarb/registreasy",
+    "hn_url": "https://news.ycombinator.com/item?id=50740889",
+    "created_at": "2026-12-03T04:53:34+00:00",
+    "story_text": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems.<p>Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them. You can also allow pulls without a password if that suits your setup.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Zig gets improved float parser/formatter",
+    "points": 233,
+    "num_comments": 57,
+    "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+    "hn_url": "https://news.ycombinator.com/item?id=50733624",
+    "created_at": "2026-12-02T18:42:21+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "points": 722,
+    "num_comments": 469,
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "hn_url": "https://news.ycombinator.com/item?id=50735572",
+    "created_at": "2026-12-02T20:28:54+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Laravel Go",
+    "points": 233,
+    "num_comments": 174,
+    "url": "https://github.com/laravel/go",
+    "hn_url": "https://news.ycombinator.com/item?id=50733083",
+    "created_at": "2026-12-02T18:16:11+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "points": 231,
+    "num_comments": 101,
+    "url": "https://8e9f.github.io/amber_eye/",
+    "hn_url": "https://news.ycombinator.com/item?id=50733552",
+    "created_at": "2026-12-02T18:38:35+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+    "points": 4,
+    "num_comments": 0,
+    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+    "hn_url": "https://news.ycombinator.com/item?id=50742379",
+    "created_at": "2026-12-03T08:07:51+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+    "points": 199,
+    "num_comments": 193,
+    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+    "hn_url": "https://news.ycombinator.com/item?id=50731512",
+    "created_at": "2026-12-02T16:35:22+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+    "points": 137,
+    "num_comments": 41,
+    "url": "https://guitarist.tools",
+    "hn_url": "https://news.ycombinator.com/item?id=50735795",
+    "created_at": "2026-12-02T20:40:38+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "AI adoption is an org design problem",
+    "points": 160,
+    "num_comments": 138,
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "hn_url": "https://news.ycombinator.com/item?id=50733215",
+    "created_at": "2026-12-02T18:22:32+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
