@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "Intellectual Debt After Generative AI",
+    "points": 57,
+    "num_comments": 16,
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "hn_url": "https://news.ycombinator.com/item?id=50757517",
+    "created_at": "2026-12-04T07:24:44+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Keeping HTTPS Connections Safe in Chrome",
+    "points": 181,
+    "num_comments": 91,
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "hn_url": "https://news.ycombinator.com/item?id=50756729",
+    "created_at": "2026-12-04T05:16:56+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "I quit big tech to build with AI",
+    "points": 536,
+    "num_comments": 267,
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "hn_url": "https://news.ycombinator.com/item?id=50754860",
+    "created_at": "2026-12-04T00:55:48+00:00",
+    "story_text": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.<p>Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver&#x2F;LLM boundaries, or the 89→15 step rebuild.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+    "points": 85,
+    "num_comments": 3,
+    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "hn_url": "https://news.ycombinator.com/item?id=50756380",
+    "created_at": "2026-12-04T04:17:06+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Future of Software Is Open Source",
+    "points": 36,
+    "num_comments": 18,
+    "url": "https://bexx.io/post/future-of-software-is-open-source/",
+    "hn_url": "https://news.ycombinator.com/item?id=50757204",
+    "created_at": "2026-12-04T06:34:56+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "How far behind are open-weight models?",
+    "points": 655,
+    "num_comments": 520,
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50748168",
+    "created_at": "2026-12-03T16:22:57+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "points": 323,
+    "num_comments": 66,
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "hn_url": "https://news.ycombinator.com/item?id=50751970",
+    "created_at": "2026-12-03T20:30:54+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Rex is now available to everyone",
+    "points": 851,
+    "num_comments": 289,
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "hn_url": "https://news.ycombinator.com/item?id=50749139",
+    "created_at": "2026-12-03T17:20:53+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Qwen4-35B-A3B",
+    "points": 641,
+    "num_comments": 140,
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "hn_url": "https://news.ycombinator.com/item?id=50755448",
+    "created_at": "2026-12-04T02:12:12+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "points": 837,
+    "num_comments": 423,
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "hn_url": "https://news.ycombinator.com/item?id=50744609",
+    "created_at": "2026-12-03T12:26:38+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "points": 411,
+    "num_comments": 71,
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "hn_url": "https://news.ycombinator.com/item?id=50750276",
+    "created_at": "2026-12-03T18:29:02+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "points": 486,
+    "num_comments": 164,
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "hn_url": "https://news.ycombinator.com/item?id=50747624",
+    "created_at": "2026-12-03T15:52:34+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Laravel for COBOL",
+    "points": 431,
+    "num_comments": 137,
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "hn_url": "https://news.ycombinator.com/item?id=50748433",
+    "created_at": "2026-12-03T16:37:44+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Prelude 9B open European model",
+    "points": 882,
+    "num_comments": 225,
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "hn_url": "https://news.ycombinator.com/item?id=50749376",
+    "created_at": "2026-12-03T17:32:51+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Am I a developer or just a good Googler? (2013)",
+    "points": 65,
+    "num_comments": 31,
+    "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+    "hn_url": "https://news.ycombinator.com/item?id=50755297",
+    "created_at": "2026-12-04T01:49:01+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "points": 174,
+    "num_comments": 150,
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "hn_url": "https://news.ycombinator.com/item?id=50756365",
+    "created_at": "2026-12-04T04:14:12+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+    "points": 296,
+    "num_comments": 204,
+    "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+    "hn_url": "https://news.ycombinator.com/item?id=50752861",
+    "created_at": "2026-12-03T21:41:18+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+    "points": 159,
+    "num_comments": 60,
+    "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+    "hn_url": "https://news.ycombinator.com/item?id=50751763",
+    "created_at": "2026-12-03T20:15:19+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Fingerprinting Chess Players by Their Move Timings",
+    "points": 127,
+    "num_comments": 38,
+    "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+    "hn_url": "https://news.ycombinator.com/item?id=50747426",
+    "created_at": "2026-12-03T15:40:53+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Flux 3.1 Image",
+    "points": 147,
+    "num_comments": 45,
+    "url": "https://bfl.ai/blog/flux-3-1",
+    "hn_url": "https://news.ycombinator.com/item?id=50750293",
+    "created_at": "2026-12-03T18:30:20+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
