@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "points": 591,
+    "num_comments": 139,
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "hn_url": "https://news.ycombinator.com/item?id=50800677",
+    "created_at": "2026-12-07T21:06:26+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Thank You HN: Six Years of Mathematics",
+    "points": 949,
+    "num_comments": 108,
+    "url": "https://news.ycombinator.com/item?id=50798828",
+    "hn_url": "https://news.ycombinator.com/item?id=50798828",
+    "created_at": "2026-12-07T18:46:09+00:00",
+    "story_text": "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.<p>One module led to another and earlier this year I completed my Master&#x27;s in Mathematics with Distinction.<p>I&#x27;ve written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:<p><a href=\"https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html\" rel=\"nofollow\">https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html</a><p>Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "points": 240,
+    "num_comments": 122,
+    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "hn_url": "https://news.ycombinator.com/item?id=50803268",
+    "created_at": "2026-12-08T01:43:08+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "points": 183,
+    "num_comments": 27,
+    "url": "https://mrbruh.com/zoom/",
+    "hn_url": "https://news.ycombinator.com/item?id=50803168",
+    "created_at": "2026-12-08T01:32:55+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Is learning a waste of time?",
+    "points": 650,
+    "num_comments": 558,
+    "url": "https://news.ycombinator.com/item?id=50797973",
+    "hn_url": "https://news.ycombinator.com/item?id=50797973",
+    "created_at": "2026-12-07T17:37:36+00:00",
+    "story_text": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could &quot;clone it with AI&quot; in 25 minutes.<p>They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin.<p>It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn&#x27;t seem all that far fetched when looking 5-10 years into the future) what&#x27;s the point in learning these things?<p>If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won&#x27;t just be made obsolete by a smarter computer?<p>The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road.<p>Now I&#x27;m not so sure. And I don&#x27;t know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something?<p>How am I supposed to know what to invest my time into career-wise when things are changing so quickly?",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "points": 107,
+    "num_comments": 12,
+    "url": "https://zhoujingyu.com/nedo/",
+    "hn_url": "https://news.ycombinator.com/item?id=50803387",
+    "created_at": "2026-12-08T02:03:23+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "points": 263,
+    "num_comments": 81,
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "hn_url": "https://news.ycombinator.com/item?id=50800830",
+    "created_at": "2026-12-07T21:20:41+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "points": 328,
+    "num_comments": 289,
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "hn_url": "https://news.ycombinator.com/item?id=50796504",
+    "created_at": "2026-12-07T15:39:06+00:00",
+    "story_text": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.<p>I think the user&#x27;s domain knowledge and the model&#x27;s ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example).  But wikis, graph dbs, project management frameworks, skills etc. don&#x27;t really tip the scales in terms of final output.<p>This is not to say workflows don&#x27;t matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "They are vibecoding in the field",
+    "points": 548,
+    "num_comments": 304,
+    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+    "hn_url": "https://news.ycombinator.com/item?id=50797510",
+    "created_at": "2026-12-07T17:00:54+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "points": 353,
+    "num_comments": 105,
+    "url": "https://cohere.com/blog/transcribe-2",
+    "hn_url": "https://news.ycombinator.com/item?id=50799662",
+    "created_at": "2026-12-07T19:49:54+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "points": 220,
+    "num_comments": 122,
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "hn_url": "https://news.ycombinator.com/item?id=50802204",
+    "created_at": "2026-12-07T23:34:06+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+    "points": 329,
+    "num_comments": 71,
+    "url": "https://defyallchallenges.com/",
+    "hn_url": "https://news.ycombinator.com/item?id=50799160",
+    "created_at": "2026-12-07T19:11:24+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Small acts of kindness matter more than you think (2023)",
+    "points": 357,
+    "num_comments": 213,
+    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+    "hn_url": "https://news.ycombinator.com/item?id=50797321",
+    "created_at": "2026-12-07T16:44:34+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "points": 550,
+    "num_comments": 149,
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "hn_url": "https://news.ycombinator.com/item?id=50793983",
+    "created_at": "2026-12-07T11:35:17+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Beyond the Theorem Economy",
+    "points": 89,
+    "num_comments": 25,
+    "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+    "hn_url": "https://news.ycombinator.com/item?id=50802424",
+    "created_at": "2026-12-07T23:56:19+00:00",
+    "story_text": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.<p>In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, without shying away from the hard questions we face as a profession. He’s a very good writer too.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+    "points": 33,
+    "num_comments": 26,
+    "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+    "hn_url": "https://news.ycombinator.com/item?id=50802361",
+    "created_at": "2026-12-07T23:50:44+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+    "points": 76,
+    "num_comments": 30,
+    "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+    "hn_url": "https://news.ycombinator.com/item?id=50802686",
+    "created_at": "2026-12-08T00:30:19+00:00",
+    "story_text": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.<p>The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+    "points": 57,
+    "num_comments": 14,
+    "url": "https://postbirdapp.com/",
+    "hn_url": "https://news.ycombinator.com/item?id=50803342",
+    "created_at": "2026-12-08T01:55:52+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+    "points": 545,
+    "num_comments": 182,
+    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+    "hn_url": "https://news.ycombinator.com/item?id=50793627",
+    "created_at": "2026-12-07T10:46:20+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Let's Make a Theremin",
+    "points": 38,
+    "num_comments": 10,
+    "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+    "hn_url": "https://news.ycombinator.com/item?id=50802312",
+    "created_at": "2026-12-07T23:45:13+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
