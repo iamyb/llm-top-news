@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+    "points": 42,
+    "num_comments": 5,
+    "url": "https://maccus.fr/en/theta-danish-social-network/",
+    "hn_url": "https://news.ycombinator.com/item?id=50836606",
+    "created_at": "2026-12-10T11:14:54+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "points": 250,
+    "num_comments": 159,
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "hn_url": "https://news.ycombinator.com/item?id=50836021",
+    "created_at": "2026-12-10T10:10:33+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Apple tests locking iPhone apps over missed device payments",
+    "points": 43,
+    "num_comments": 32,
+    "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+    "hn_url": "https://news.ycombinator.com/item?id=50835942",
+    "created_at": "2026-12-10T10:00:28+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Run iOS 27 as an App on Android",
+    "points": 320,
+    "num_comments": 120,
+    "url": "https://github.com/tiann/iDroid",
+    "hn_url": "https://news.ycombinator.com/item?id=50833569",
+    "created_at": "2026-12-10T04:39:10+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "points": 1129,
+    "num_comments": 437,
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "hn_url": "https://news.ycombinator.com/item?id=50826306",
+    "created_at": "2026-12-09T18:16:47+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Stolen ebike recovery, the FLIT way",
+    "points": 34,
+    "num_comments": 30,
+    "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+    "hn_url": "https://news.ycombinator.com/item?id=50835779",
+    "created_at": "2026-12-10T09:37:38+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+    "points": 40,
+    "num_comments": 12,
+    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+    "hn_url": "https://news.ycombinator.com/item?id=50835309",
+    "created_at": "2026-12-10T08:34:00+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "points": 248,
+    "num_comments": 143,
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "hn_url": "https://news.ycombinator.com/item?id=50832741",
+    "created_at": "2026-12-10T02:39:35+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+    "points": 13,
+    "num_comments": 1,
+    "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+    "hn_url": "https://news.ycombinator.com/item?id=50835970",
+    "created_at": "2026-12-10T10:04:07+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "points": 188,
+    "num_comments": 40,
+    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "hn_url": "https://news.ycombinator.com/item?id=50831882",
+    "created_at": "2026-12-10T01:10:32+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+    "points": 464,
+    "num_comments": 227,
+    "url": "https://olo-desktop.com/",
+    "hn_url": "https://news.ycombinator.com/item?id=50829167",
+    "created_at": "2026-12-09T21:29:44+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+    "points": 36,
+    "num_comments": 0,
+    "url": "https://github.com/apple-aiml-research/ml-simplefold",
+    "hn_url": "https://news.ycombinator.com/item?id=50834275",
+    "created_at": "2026-12-10T06:20:01+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": ".NET Framework flaw lets unauthenticated attackers run code",
+    "points": 254,
+    "num_comments": 102,
+    "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "hn_url": "https://news.ycombinator.com/item?id=50828804",
+    "created_at": "2026-12-09T21:03:04+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "points": 187,
+    "num_comments": 77,
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "hn_url": "https://news.ycombinator.com/item?id=50831338",
+    "created_at": "2026-12-10T00:10:33+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "points": 561,
+    "num_comments": 182,
+    "url": "https://weightspacelabs.ai/theta/",
+    "hn_url": "https://news.ycombinator.com/item?id=50823377",
+    "created_at": "2026-12-09T14:59:58+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "points": 627,
+    "num_comments": 299,
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "hn_url": "https://news.ycombinator.com/item?id=50828982",
+    "created_at": "2026-12-09T21:16:45+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "points": 355,
+    "num_comments": 251,
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "hn_url": "https://news.ycombinator.com/item?id=50833479",
+    "created_at": "2026-12-10T04:24:35+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "GPUI Has Its Own Repository",
+    "points": 256,
+    "num_comments": 80,
+    "url": "https://zed.dev/blog/gpui-own-repository",
+    "hn_url": "https://news.ycombinator.com/item?id=50827147",
+    "created_at": "2026-12-09T19:05:35+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Oil Wells Hidden in Plain Sight in L.A",
+    "points": 87,
+    "num_comments": 37,
+    "url": "https://lamag.com/technology/hidden-oil-wells/",
+    "hn_url": "https://news.ycombinator.com/item?id=50831582",
+    "created_at": "2026-12-10T00:34:37+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+    "points": 1022,
+    "num_comments": 550,
+    "url": "https://twitter.com/i/trending/2130681329087906197",
+    "hn_url": "https://news.ycombinator.com/item?id=50826766",
+    "created_at": "2026-12-09T18:43:50+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf</a>",
+    "matched_keywords": []
+  }
+]
