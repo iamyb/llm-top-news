@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "Is your son an open source AI hacker?",
+    "points": 255,
+    "num_comments": 44,
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50848787",
+    "created_at": "2026-12-11T05:00:21+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "How to Make Real Pixel Art Games with AI",
+    "points": 39,
+    "num_comments": 7,
+    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+    "hn_url": "https://news.ycombinator.com/item?id=50849320",
+    "created_at": "2026-12-11T06:19:26+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "GitLab pushes a prompt injection to every instance",
+    "points": 585,
+    "num_comments": 313,
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "hn_url": "https://news.ycombinator.com/item?id=50843712",
+    "created_at": "2026-12-10T20:13:06+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Pretraining data can play a large role in misalignment",
+    "points": 144,
+    "num_comments": 109,
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "hn_url": "https://news.ycombinator.com/item?id=50847451",
+    "created_at": "2026-12-11T01:42:06+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Evangelion UI",
+    "points": 620,
+    "num_comments": 113,
+    "url": "https://www.ff.bio/ui/evangelion",
+    "hn_url": "https://news.ycombinator.com/item?id=50842081",
+    "created_at": "2026-12-10T18:28:53+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Bring back netbooks please",
+    "points": 357,
+    "num_comments": 364,
+    "url": "https://jetgirl.art/bring-back-netbooks-please/",
+    "hn_url": "https://news.ycombinator.com/item?id=50844197",
+    "created_at": "2026-12-10T20:48:43+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "points": 115,
+    "num_comments": 83,
+    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+    "hn_url": "https://news.ycombinator.com/item?id=50847550",
+    "created_at": "2026-12-11T01:58:35+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\" rel=\"nofollow\">https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secre...</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Attention really is all you need",
+    "points": 532,
+    "num_comments": 186,
+    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50843521",
+    "created_at": "2026-12-10T20:01:47+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "points": 482,
+    "num_comments": 245,
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "hn_url": "https://news.ycombinator.com/item?id=50847856",
+    "created_at": "2026-12-11T02:39:54+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Gemini Transcribe 1",
+    "points": 494,
+    "num_comments": 263,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "hn_url": "https://news.ycombinator.com/item?id=50841026",
+    "created_at": "2026-12-10T17:17:34+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+    "points": 147,
+    "num_comments": 58,
+    "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50846306",
+    "created_at": "2026-12-10T23:32:35+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Artex: AI autonomous penetration testing system",
+    "points": 113,
+    "num_comments": 38,
+    "url": "https://github.com/BaaRai/ARTEX",
+    "hn_url": "https://news.ycombinator.com/item?id=50846892",
+    "created_at": "2026-12-11T00:31:36+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Visualizing code helps a lot",
+    "points": 227,
+    "num_comments": 85,
+    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+    "hn_url": "https://news.ycombinator.com/item?id=50843876",
+    "created_at": "2026-12-10T20:24:57+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Grafana introduces open-weight models for Observability",
+    "points": 260,
+    "num_comments": 17,
+    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+    "hn_url": "https://news.ycombinator.com/item?id=50843120",
+    "created_at": "2026-12-10T19:37:37+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "German restaurant serves up the full grandma experience",
+    "points": 151,
+    "num_comments": 70,
+    "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+    "hn_url": "https://news.ycombinator.com/item?id=50843600",
+    "created_at": "2026-12-10T20:05:21+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+    "points": 37,
+    "num_comments": 9,
+    "url": "https://seg6.space/underlay/",
+    "hn_url": "https://news.ycombinator.com/item?id=50848651",
+    "created_at": "2026-12-11T04:39:47+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+    "points": 127,
+    "num_comments": 16,
+    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "hn_url": "https://news.ycombinator.com/item?id=50843159",
+    "created_at": "2026-12-10T19:39:30+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "How Boom Supersonic is building a jet engine from scratch [video]",
+    "points": 99,
+    "num_comments": 86,
+    "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+    "hn_url": "https://news.ycombinator.com/item?id=50843262",
+    "created_at": "2026-12-10T19:46:01+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "MyTcl Is a Tcl/Tk IDE",
+    "points": 108,
+    "num_comments": 28,
+    "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+    "hn_url": "https://news.ycombinator.com/item?id=50843623",
+    "created_at": "2026-12-10T20:06:35+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "points": 292,
+    "num_comments": 46,
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "hn_url": "https://news.ycombinator.com/item?id=50838361",
+    "created_at": "2026-12-10T14:04:16+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
