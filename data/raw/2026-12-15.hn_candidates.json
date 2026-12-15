@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "points": 265,
+    "num_comments": 126,
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "hn_url": "https://news.ycombinator.com/item?id=50899404",
+    "created_at": "2026-12-15T00:41:50+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Skydive",
+    "points": 1176,
+    "num_comments": 1055,
+    "url": "https://openai.com/index/meet-skydive/",
+    "hn_url": "https://news.ycombinator.com/item?id=50895017",
+    "created_at": "2026-12-14T19:02:44+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "points": 1964,
+    "num_comments": 841,
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "hn_url": "https://news.ycombinator.com/item?id=50889013",
+    "created_at": "2026-12-14T12:40:17+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Haiku Activity and Contract Report, November 2026",
+    "points": 37,
+    "num_comments": 8,
+    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+    "hn_url": "https://news.ycombinator.com/item?id=50899849",
+    "created_at": "2026-12-15T01:41:33+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Technical Review at Oxide",
+    "points": 249,
+    "num_comments": 75,
+    "url": "https://rfd.shared.oxide.computer/rfd/0801",
+    "hn_url": "https://news.ycombinator.com/item?id=50895419",
+    "created_at": "2026-12-14T19:25:33+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "points": 227,
+    "num_comments": 75,
+    "url": "https://github.com/ds-kimi/keytremor",
+    "hn_url": "https://news.ycombinator.com/item?id=50896804",
+    "created_at": "2026-12-14T20:43:21+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Unauthorized access to the information system of France's Ministry of Finance",
+    "points": 155,
+    "num_comments": 39,
+    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+    "hn_url": "https://news.ycombinator.com/item?id=50897197",
+    "created_at": "2026-12-14T21:12:33+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Gemini Agent",
+    "points": 455,
+    "num_comments": 228,
+    "url": "https://gemini.google/overview/agent/",
+    "hn_url": "https://news.ycombinator.com/item?id=50893169",
+    "created_at": "2026-12-14T17:12:31+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "No home",
+    "points": 364,
+    "num_comments": 127,
+    "url": "https://ethanmarcotte.com/wrote/no-home/",
+    "hn_url": "https://news.ycombinator.com/item?id=50894248",
+    "created_at": "2026-12-14T18:15:13+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "points": 37,
+    "num_comments": 7,
+    "url": "https://taggart-tech.com/edge/",
+    "hn_url": "https://news.ycombinator.com/item?id=50899866",
+    "created_at": "2026-12-15T01:44:10+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "HashiCorp HCP Terraform is still down after the weekend",
+    "points": 588,
+    "num_comments": 357,
+    "url": "https://status.hashicorp.com",
+    "hn_url": "https://news.ycombinator.com/item?id=50889233",
+    "created_at": "2026-12-14T12:58:59+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "I got hacked and now treat local security with more care",
+    "points": 214,
+    "num_comments": 77,
+    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+    "hn_url": "https://news.ycombinator.com/item?id=50895210",
+    "created_at": "2026-12-14T19:14:50+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "points": 50,
+    "num_comments": 47,
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50899093",
+    "created_at": "2026-12-15T00:05:28+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "I cut GTA Online loading times by 70% (2021)",
+    "points": 292,
+    "num_comments": 120,
+    "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+    "hn_url": "https://news.ycombinator.com/item?id=50893962",
+    "created_at": "2026-12-14T18:00:33+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+    "points": 228,
+    "num_comments": 25,
+    "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+    "hn_url": "https://news.ycombinator.com/item?id=50893491",
+    "created_at": "2026-12-14T17:30:31+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "LLM Memory Calculator",
+    "points": 68,
+    "num_comments": 10,
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+    "hn_url": "https://news.ycombinator.com/item?id=50891904",
+    "created_at": "2026-12-14T16:01:18+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Permission received from Arm to keep running this site",
+    "points": 738,
+    "num_comments": 86,
+    "url": "https://arm.jonpalmisc.com/?date=20261214",
+    "hn_url": "https://news.ycombinator.com/item?id=50894458",
+    "created_at": "2026-12-14T18:28:49+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Service Degradation on Microsoft 365",
+    "points": 267,
+    "num_comments": 113,
+    "url": "https://status.cloud.microsoft/#2026-12-14",
+    "hn_url": "https://news.ycombinator.com/item?id=50891222",
+    "created_at": "2026-12-14T15:21:29+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Simulating iOS and Android",
+    "points": 171,
+    "num_comments": 28,
+    "url": "https://peachsim.com/why",
+    "hn_url": "https://news.ycombinator.com/item?id=50894740",
+    "created_at": "2026-12-14T18:45:56+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+    "points": 518,
+    "num_comments": 213,
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+    "hn_url": "https://news.ycombinator.com/item?id=50888073",
+    "created_at": "2026-12-14T10:40:24+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
