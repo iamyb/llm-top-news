@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "points": 583,
+    "num_comments": 238,
+    "url": "https://news.ycombinator.com/item?id=50927980",
+    "hn_url": "https://news.ycombinator.com/item?id=50927980",
+    "created_at": "2026-12-16T23:44:46+00:00",
+    "story_text": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p><a href=\"https:&#x2F;&#x2F;ccla.org&#x2F;take-action&#x2F;civil-liberties-alerts&#x2F;bill-c-22-lawful-access-threatens-your-privacy-and-security&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;ccla.org&#x2F;take-action&#x2F;civil-liberties-alerts&#x2F;bill-c-2...</a><p><a href=\"https:&#x2F;&#x2F;windscribe.com&#x2F;blog&#x2F;windscribe-is-leaving-canada&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;windscribe.com&#x2F;blog&#x2F;windscribe-is-leaving-canada&#x2F;</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The end of Anna's Archive",
+    "points": 2535,
+    "num_comments": 620,
+    "url": "https://annas-archive.gl/",
+    "hn_url": "https://news.ycombinator.com/item?id=50924202",
+    "created_at": "2026-12-16T18:58:40+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Own Your Phone",
+    "points": 792,
+    "num_comments": 241,
+    "url": "https://www.ownyourphone.org/",
+    "hn_url": "https://news.ycombinator.com/item?id=50925154",
+    "created_at": "2026-12-16T19:58:25+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "points": 169,
+    "num_comments": 55,
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "hn_url": "https://news.ycombinator.com/item?id=50928210",
+    "created_at": "2026-12-17T00:04:32+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "points": 59,
+    "num_comments": 7,
+    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "hn_url": "https://news.ycombinator.com/item?id=50928992",
+    "created_at": "2026-12-17T01:12:08+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "points": 364,
+    "num_comments": 101,
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "hn_url": "https://news.ycombinator.com/item?id=50924548",
+    "created_at": "2026-12-16T19:19:40+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Upcoming Critical PHP Security Release",
+    "points": 164,
+    "num_comments": 93,
+    "url": "https://www.php.net/archive/2026.php",
+    "hn_url": "https://news.ycombinator.com/item?id=50925121",
+    "created_at": "2026-12-16T19:56:01+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "points": 248,
+    "num_comments": 101,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "hn_url": "https://news.ycombinator.com/item?id=50925298",
+    "created_at": "2026-12-16T20:07:25+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "points": 294,
+    "num_comments": 79,
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "hn_url": "https://news.ycombinator.com/item?id=50923985",
+    "created_at": "2026-12-16T18:45:47+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "points": 155,
+    "num_comments": 34,
+    "url": "https://wisdomtable.ai/",
+    "hn_url": "https://news.ycombinator.com/item?id=50927560",
+    "created_at": "2026-12-16T23:02:25+00:00",
+    "story_text": "Hi HN. I&#x27;m 80. Over a long life I&#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&#x27;s lineage. I&#x27;m not a programmer. I built this over a few months on my iPad, by talking it through with Claude.<p>The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice &quot;tell me more,&quot; or sum up the table: where the voices agree, where they differ, and one thing to carry with you.<p>The replies are imagined by AI from each person&#x27;s real teachings and way of speaking. They&#x27;re not quotes, and the site says so. I think of it as an invitation to go and read the real words.<p>Under the hood it&#x27;s one HTML page on GitHub Pages, with a small Cloudflare Worker that calls Claude. There are no accounts, no ads and nothing stored. It&#x27;s free; I cover the AI costs as a gift.<p>The few people I&#x27;ve shown it to have found it fun, and sometimes moving. I&#x27;d love to hear what you&#x27;d ask it, who&#x27;s missing from the table, and where it falls short.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "AI undermines decades of research on effective problem solving",
+    "points": 399,
+    "num_comments": 178,
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "hn_url": "https://news.ycombinator.com/item?id=50921804",
+    "created_at": "2026-12-16T16:23:17+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Micron and Apple expand partnership with American-made memory",
+    "points": 443,
+    "num_comments": 204,
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "hn_url": "https://news.ycombinator.com/item?id=50920167",
+    "created_at": "2026-12-16T14:29:14+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Windscribe Is Leaving Canada",
+    "points": 109,
+    "num_comments": 12,
+    "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+    "hn_url": "https://news.ycombinator.com/item?id=50926931",
+    "created_at": "2026-12-16T22:05:48+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts",
+    "points": 10,
+    "num_comments": 1,
+    "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+    "hn_url": "https://news.ycombinator.com/item?id=50929378",
+    "created_at": "2026-12-17T01:49:38+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "CU scientists discover first new land mammal from the US in 8 decades",
+    "points": 54,
+    "num_comments": 4,
+    "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+    "hn_url": "https://news.ycombinator.com/item?id=50927987",
+    "created_at": "2026-12-16T23:45:36+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "points": 454,
+    "num_comments": 118,
+    "url": "https://github.com/saadkamal/opensky",
+    "hn_url": "https://news.ycombinator.com/item?id=50920909",
+    "created_at": "2026-12-16T15:19:06+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Muse Ember 1.1",
+    "points": 141,
+    "num_comments": 57,
+    "url": "https://dev.meta.ai/models/muse-ember",
+    "hn_url": "https://news.ycombinator.com/item?id=50925648",
+    "created_at": "2026-12-16T20:31:53+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Xorg-Server 26.1.0",
+    "points": 145,
+    "num_comments": 63,
+    "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50925118",
+    "created_at": "2026-12-16T19:55:58+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "points": 137,
+    "num_comments": 95,
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50924467",
+    "created_at": "2026-12-16T19:15:05+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "What's using all my System Data on iOS?",
+    "points": 130,
+    "num_comments": 44,
+    "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+    "hn_url": "https://news.ycombinator.com/item?id=50921498",
+    "created_at": "2026-12-16T16:00:10+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
