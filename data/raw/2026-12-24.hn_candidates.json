@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "A Sonnet for Another Machine",
+    "points": 118,
+    "num_comments": 89,
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "hn_url": "https://news.ycombinator.com/item?id=51032133",
+    "created_at": "2026-12-24T02:13:48+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Shellvetica",
+    "points": 975,
+    "num_comments": 135,
+    "url": "https://eieio.games/shellvetica/",
+    "hn_url": "https://news.ycombinator.com/item?id=51025885",
+    "created_at": "2026-12-23T17:13:48+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "I Stand with ASML",
+    "points": 131,
+    "num_comments": 72,
+    "url": "https://lithowar.com/stand-with-asml/",
+    "hn_url": "https://news.ycombinator.com/item?id=51030446",
+    "created_at": "2026-12-23T23:10:10+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "points": 296,
+    "num_comments": 173,
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "hn_url": "https://news.ycombinator.com/item?id=51030873",
+    "created_at": "2026-12-23T23:53:32+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "points": 151,
+    "num_comments": 50,
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "hn_url": "https://news.ycombinator.com/item?id=51030851",
+    "created_at": "2026-12-23T23:51:07+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "points": 370,
+    "num_comments": 176,
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "hn_url": "https://news.ycombinator.com/item?id=51026332",
+    "created_at": "2026-12-23T17:46:50+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "points": 146,
+    "num_comments": 79,
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "hn_url": "https://news.ycombinator.com/item?id=51029028",
+    "created_at": "2026-12-23T21:18:15+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+    "points": 48,
+    "num_comments": 13,
+    "url": "https://news.ycombinator.com/item?id=51031812",
+    "hn_url": "https://news.ycombinator.com/item?id=51031812",
+    "created_at": "2026-12-24T01:38:28+00:00",
+    "story_text": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.<p>We&#x27;ve opened numerous support tickets and received zero response or explanation. The instance is still being billed.<p>The error is entirely on the Vultr side, we haven&#x27;t changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can&#x27;t be accessed.<p>I suspect it&#x27;s related to Singapore region maintenance they did a few days ago.<p>Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad.<p>This is the first major issue I&#x27;ve had with Vultr; we run about 5 production servers with them. We&#x27;re now in the process of switching away.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "points": 490,
+    "num_comments": 193,
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "hn_url": "https://news.ycombinator.com/item?id=51027707",
+    "created_at": "2026-12-23T19:26:21+00:00",
+    "story_text": "Today I have been doing a fun, Christmas-themed mini CTF:  <a href=\"https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;</a><p>Separately, I have Daybreak Blue access, and thought I&#x27;d test to see if the Anthropic enshittification is contagious.  tl;dr it is.<p>Even with Daybreak enabled, 6.1-Sol refused to break the XOR &quot;encryption&quot; in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  <a href=\"https:&#x2F;&#x2F;cryptopals.com&#x2F;sets&#x2F;1&#x2F;challenges&#x2F;6\" rel=\"nofollow\">https:&#x2F;&#x2F;cryptopals.com&#x2F;sets&#x2F;1&#x2F;challenges&#x2F;6</a><p>To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:<p>&gt;I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.<p>I interrogated the model a bit, and it summed up the situation nicely:<p>&gt;I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis.<p>I&#x27;m so fucking tired of this shit.  Download your abliterated models before the billionaires make them illegal.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "points": 147,
+    "num_comments": 37,
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51028154",
+    "created_at": "2026-12-23T20:02:11+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Paged Out Issue #10 [pdf]",
+    "points": 160,
+    "num_comments": 13,
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "hn_url": "https://news.ycombinator.com/item?id=51028780",
+    "created_at": "2026-12-23T20:57:30+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "points": 320,
+    "num_comments": 130,
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "hn_url": "https://news.ycombinator.com/item?id=51025260",
+    "created_at": "2026-12-23T16:29:20+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+    "points": 85,
+    "num_comments": 32,
+    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+    "hn_url": "https://news.ycombinator.com/item?id=51028871",
+    "created_at": "2026-12-23T21:04:41+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "points": 130,
+    "num_comments": 70,
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "hn_url": "https://news.ycombinator.com/item?id=51028083",
+    "created_at": "2026-12-23T19:56:25+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+    "points": 14,
+    "num_comments": 4,
+    "url": "https://nissestyrelsen.dk/en/index.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51031398",
+    "created_at": "2026-12-24T00:50:46+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+    "points": 78,
+    "num_comments": 12,
+    "url": "https://hexagonmath.org/2612.06298v1",
+    "hn_url": "https://news.ycombinator.com/item?id=51028661",
+    "created_at": "2026-12-23T20:45:35+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The Tragedy of WebRTC",
+    "points": 78,
+    "num_comments": 28,
+    "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+    "hn_url": "https://news.ycombinator.com/item?id=51029680",
+    "created_at": "2026-12-23T22:12:22+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Ono-Sendai Model 7",
+    "points": 36,
+    "num_comments": 15,
+    "url": "https://runbeyondreality.com/",
+    "hn_url": "https://news.ycombinator.com/item?id=51030392",
+    "created_at": "2026-12-23T23:06:06+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "What happened to SkyMall's IP addresses?",
+    "points": 142,
+    "num_comments": 44,
+    "url": "https://quin.fyi/posts/skymall.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51026488",
+    "created_at": "2026-12-23T17:58:39+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Perplexity for Engineering",
+    "points": 57,
+    "num_comments": 27,
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "hn_url": "https://news.ycombinator.com/item?id=51028620",
+    "created_at": "2026-12-23T20:41:53+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
