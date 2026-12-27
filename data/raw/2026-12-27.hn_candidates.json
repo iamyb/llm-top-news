@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "points": 821,
+    "num_comments": 345,
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "hn_url": "https://news.ycombinator.com/item?id=51062875",
+    "created_at": "2026-12-26T16:19:19+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "points": 126,
+    "num_comments": 27,
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "hn_url": "https://news.ycombinator.com/item?id=51066798",
+    "created_at": "2026-12-26T21:18:28+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "UK Pirate Radio – Archive of British pirate radio stations",
+    "points": 137,
+    "num_comments": 41,
+    "url": "https://ukpirateradio.co.uk/",
+    "hn_url": "https://news.ycombinator.com/item?id=51066416",
+    "created_at": "2026-12-26T20:44:20+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Tell HN: Everyone is building something and no one is using anything",
+    "points": 1380,
+    "num_comments": 998,
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "hn_url": "https://news.ycombinator.com/item?id=51061881",
+    "created_at": "2026-12-26T15:10:46+00:00",
+    "story_text": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<p>Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.<p>All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The Art of the Holzhausen",
+    "points": 36,
+    "num_comments": 7,
+    "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51068052",
+    "created_at": "2026-12-26T23:19:56+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The bitter lesson of biology: Compute doesn’t always win",
+    "points": 296,
+    "num_comments": 331,
+    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "hn_url": "https://news.ycombinator.com/item?id=51061657",
+    "created_at": "2026-12-26T14:51:39+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "points": 181,
+    "num_comments": 47,
+    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+    "hn_url": "https://news.ycombinator.com/item?id=51057952",
+    "created_at": "2026-12-26T06:07:48+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "points": 152,
+    "num_comments": 74,
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "hn_url": "https://news.ycombinator.com/item?id=51063954",
+    "created_at": "2026-12-26T17:35:31+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "How BART Works",
+    "points": 10,
+    "num_comments": 7,
+    "url": "https://gaissmai.github.io/bart/",
+    "hn_url": "https://news.ycombinator.com/item?id=51062572",
+    "created_at": "2026-12-26T16:00:24+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "points": 9,
+    "num_comments": 0,
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "hn_url": "https://news.ycombinator.com/item?id=51065904",
+    "created_at": "2026-12-26T20:01:22+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Publishing Git repos with a static site generator",
+    "points": 7,
+    "num_comments": 3,
+    "url": "https://alexwlchan.net/2026/static-git/",
+    "hn_url": "https://news.ycombinator.com/item?id=51060847",
+    "created_at": "2026-12-26T13:31:03+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "C/C++: Faster Than Light Compiler",
+    "points": 126,
+    "num_comments": 95,
+    "url": "https://rysana.com/ftlc",
+    "hn_url": "https://news.ycombinator.com/item?id=51066178",
+    "created_at": "2026-12-26T20:23:20+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Simpler, Faster, Alternative to Nix",
+    "points": 332,
+    "num_comments": 171,
+    "url": "https://namios.dev/#",
+    "hn_url": "https://news.ycombinator.com/item?id=51060641",
+    "created_at": "2026-12-26T13:08:10+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+    "points": 49,
+    "num_comments": 15,
+    "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+    "hn_url": "https://news.ycombinator.com/item?id=51068653",
+    "created_at": "2026-12-27T00:26:40+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Reflections on Gandhi (1949)",
+    "points": 38,
+    "num_comments": 18,
+    "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+    "hn_url": "https://news.ycombinator.com/item?id=51067022",
+    "created_at": "2026-12-26T21:38:21+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "points": 193,
+    "num_comments": 202,
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "hn_url": "https://news.ycombinator.com/item?id=51058031",
+    "created_at": "2026-12-26T06:21:09+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Is by humans, for humans and about humans – statement of purpose",
+    "points": 16,
+    "num_comments": 1,
+    "url": "https://sic.pm/about/purpose/",
+    "hn_url": "https://news.ycombinator.com/item?id=51069310",
+    "created_at": "2026-12-27T01:59:18+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "London's facial recognition cameras blur the lines between security and privacy",
+    "points": 140,
+    "num_comments": 156,
+    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "hn_url": "https://news.ycombinator.com/item?id=51059804",
+    "created_at": "2026-12-26T11:10:31+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Moonotype: A font that runs Lua",
+    "points": 87,
+    "num_comments": 17,
+    "url": "https://moonotype.jross.dev/",
+    "hn_url": "https://news.ycombinator.com/item?id=51058779",
+    "created_at": "2026-12-26T08:22:22+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "My blog does not have DNSSEC any more",
+    "points": 81,
+    "num_comments": 59,
+    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51063338",
+    "created_at": "2026-12-26T16:48:44+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
