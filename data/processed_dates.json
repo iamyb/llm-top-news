@@ -95,6 +95,7 @@
   "daily:2026-12-25",
   "daily:2026-12-26",
   "daily:2026-12-27",
+  "daily:2026-12-28",
   "weekly:2026-W39",
   "weekly:2026-W40",
   "weekly:2026-W41",
@@ -108,5 +109,6 @@
   "weekly:2026-W49",
   "weekly:2026-W50",
   "weekly:2026-W51",
-  "weekly:2026-W52"
+  "weekly:2026-W52",
+  "weekly:2026-W53"
 ]

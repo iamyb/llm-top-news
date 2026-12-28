@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "points": 197,
+    "num_comments": 80,
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "hn_url": "https://news.ycombinator.com/item?id=51080048",
+    "created_at": "2026-12-28T00:56:44+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Pulling up the ladder, locking down the future",
+    "points": 1157,
+    "num_comments": 526,
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "hn_url": "https://news.ycombinator.com/item?id=51074546",
+    "created_at": "2026-12-27T15:02:38+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "points": 77,
+    "num_comments": 19,
+    "url": "https://status.ansible.community",
+    "hn_url": "https://news.ycombinator.com/item?id=51079983",
+    "created_at": "2026-12-28T00:46:43+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "points": 489,
+    "num_comments": 91,
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "hn_url": "https://news.ycombinator.com/item?id=51075712",
+    "created_at": "2026-12-27T16:51:00+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "points": 42,
+    "num_comments": 13,
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "hn_url": "https://news.ycombinator.com/item?id=51079804",
+    "created_at": "2026-12-28T00:19:36+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "points": 146,
+    "num_comments": 38,
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "hn_url": "https://news.ycombinator.com/item?id=51080837",
+    "created_at": "2026-12-28T02:32:15+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+    "points": 35,
+    "num_comments": 12,
+    "url": "https://echo.ls/smb1-ace/",
+    "hn_url": "https://news.ycombinator.com/item?id=51079811",
+    "created_at": "2026-12-28T00:21:13+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "New Collision Attacks on SHA-512",
+    "points": 565,
+    "num_comments": 175,
+    "url": "https://eprint.iacr.org/2026/3595",
+    "hn_url": "https://news.ycombinator.com/item?id=51072633",
+    "created_at": "2026-12-27T11:10:56+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "points": 347,
+    "num_comments": 70,
+    "url": "https://tinyapps.org/",
+    "hn_url": "https://news.ycombinator.com/item?id=51073734",
+    "created_at": "2026-12-27T13:45:12+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "I want my MTV Rewind",
+    "points": 23,
+    "num_comments": 9,
+    "url": "https://wantmymtv.org/",
+    "hn_url": "https://news.ycombinator.com/item?id=51080029",
+    "created_at": "2026-12-28T00:54:50+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "points": 233,
+    "num_comments": 109,
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51074580",
+    "created_at": "2026-12-27T15:05:27+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Why people don't use RSS readers",
+    "points": 23,
+    "num_comments": 13,
+    "url": "https://dynomight.net/feed-readers/",
+    "hn_url": "https://news.ycombinator.com/item?id=51080118",
+    "created_at": "2026-12-28T01:08:01+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "points": 370,
+    "num_comments": 295,
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "hn_url": "https://news.ycombinator.com/item?id=51073598",
+    "created_at": "2026-12-27T13:29:24+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+    "points": 12,
+    "num_comments": 2,
+    "url": "https://arxiv.org/abs/2612.32252",
+    "hn_url": "https://news.ycombinator.com/item?id=51080492",
+    "created_at": "2026-12-28T01:49:16+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Open Source Is Broken",
+    "points": 38,
+    "num_comments": 35,
+    "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
+    "hn_url": "https://news.ycombinator.com/item?id=51079836",
+    "created_at": "2026-12-28T00:25:12+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Asahi Linux Progress Linux 7.4",
+    "points": 473,
+    "num_comments": 191,
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "hn_url": "https://news.ycombinator.com/item?id=51072336",
+    "created_at": "2026-12-27T10:13:54+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "points": 21,
+    "num_comments": 0,
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+    "hn_url": "https://news.ycombinator.com/item?id=51079145",
+    "created_at": "2026-12-27T22:55:25+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "New stool test detects 90% of colorectal cancer cases",
+    "points": 313,
+    "num_comments": 123,
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "hn_url": "https://news.ycombinator.com/item?id=51076855",
+    "created_at": "2026-12-27T18:46:34+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "points": 63,
+    "num_comments": 14,
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "hn_url": "https://news.ycombinator.com/item?id=51076992",
+    "created_at": "2026-12-27T19:02:55+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "He was one of the world’s most wanted men, so he bought a west African country",
+    "points": 317,
+    "num_comments": 170,
+    "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "hn_url": "https://news.ycombinator.com/item?id=51072509",
+    "created_at": "2026-12-27T10:48:46+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;www.economist.com&#x2F;interactive&#x2F;1843&#x2F;2026&#x2F;09&#x2F;18&#x2F;cocaine-trafficking-sierra-leone\" rel=\"nofollow\">https:&#x2F;&#x2F;www.economist.com&#x2F;interactive&#x2F;1843&#x2F;2026&#x2F;09&#x2F;18&#x2F;cocain...</a>",
+    "matched_keywords": []
+  }
+]
