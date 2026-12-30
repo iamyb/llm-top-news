@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "points": 585,
+    "num_comments": 216,
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "hn_url": "https://news.ycombinator.com/item?id=51109070",
+    "created_at": "2026-12-29T20:01:30+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Best short but information dense books?",
+    "points": 213,
+    "num_comments": 171,
+    "url": "https://news.ycombinator.com/item?id=51109767",
+    "hn_url": "https://news.ycombinator.com/item?id=51109767",
+    "created_at": "2026-12-29T20:50:58+00:00",
+    "story_text": "For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but short and not just a textbook?<p>To put it like karpathy, a high “eurekas per second”",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Why is everyone making the same game?",
+    "points": 170,
+    "num_comments": 92,
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "hn_url": "https://news.ycombinator.com/item?id=51110905",
+    "created_at": "2026-12-29T22:09:08+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Happy 17th Birthday to Krebsonsecurity.com",
+    "points": 29,
+    "num_comments": 0,
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "hn_url": "https://news.ycombinator.com/item?id=51111927",
+    "created_at": "2026-12-29T23:33:38+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "points": 1474,
+    "num_comments": 743,
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "hn_url": "https://news.ycombinator.com/item?id=51104011",
+    "created_at": "2026-12-29T14:16:35+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacker-stole-code-ai-models.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke...</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Europe's Electricity, Live",
+    "points": 538,
+    "num_comments": 229,
+    "url": "https://380kv.eu/",
+    "hn_url": "https://news.ycombinator.com/item?id=51106419",
+    "created_at": "2026-12-29T16:56:17+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "points": 115,
+    "num_comments": 10,
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "hn_url": "https://news.ycombinator.com/item?id=51106581",
+    "created_at": "2026-12-29T17:06:32+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "points": 129,
+    "num_comments": 22,
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "hn_url": "https://news.ycombinator.com/item?id=51109304",
+    "created_at": "2026-12-29T20:17:47+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "A £6 radar motion sensor that detects people through a closed door",
+    "points": 47,
+    "num_comments": 9,
+    "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+    "hn_url": "https://news.ycombinator.com/item?id=51098506",
+    "created_at": "2026-12-29T03:36:59+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "String operations are evil, pick a better data structure instead",
+    "points": 50,
+    "num_comments": 15,
+    "url": "https://boppreh.com/strings",
+    "hn_url": "https://news.ycombinator.com/item?id=51110347",
+    "created_at": "2026-12-29T21:29:12+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "We have forgotten that privacy is a means, not a goal [video]",
+    "points": 123,
+    "num_comments": 56,
+    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "hn_url": "https://news.ycombinator.com/item?id=51108394",
+    "created_at": "2026-12-29T19:14:09+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The next wave of software innovation will come from removing layers",
+    "points": 55,
+    "num_comments": 15,
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "hn_url": "https://news.ycombinator.com/item?id=51105149",
+    "created_at": "2026-12-29T15:33:56+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "points": 423,
+    "num_comments": 112,
+    "url": "https://github.com/simeronAI/marlin",
+    "hn_url": "https://news.ycombinator.com/item?id=51105330",
+    "created_at": "2026-12-29T15:45:09+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "EWM – Emacs Wayland Manager",
+    "points": 92,
+    "num_comments": 7,
+    "url": "https://codeberg.org/ezemtsov/ewm",
+    "hn_url": "https://news.ycombinator.com/item?id=51099258",
+    "created_at": "2026-12-29T05:16:12+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "1700 rave tapes uploaded to the Internet Archive",
+    "points": 318,
+    "num_comments": 107,
+    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51104263",
+    "created_at": "2026-12-29T14:34:50+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+    "points": 71,
+    "num_comments": 19,
+    "url": "https://pentester.ca/blog/troomi",
+    "hn_url": "https://news.ycombinator.com/item?id=51108351",
+    "created_at": "2026-12-29T19:11:52+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+    "points": 283,
+    "num_comments": 195,
+    "url": "https://github.com/constantterm/gln",
+    "hn_url": "https://news.ycombinator.com/item?id=51102377",
+    "created_at": "2026-12-29T11:58:22+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-unified-theory-just-solved-by-ai&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-u...</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Using Merkle trees as a final line of defense and a challenge",
+    "points": 54,
+    "num_comments": 4,
+    "url": "https://blog.magnolia-ca.eu/signer/",
+    "hn_url": "https://news.ycombinator.com/item?id=51098273",
+    "created_at": "2026-12-29T03:01:36+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "points": 34,
+    "num_comments": 4,
+    "url": "https://github.com/colombo-77/trapman",
+    "hn_url": "https://news.ycombinator.com/item?id=51102137",
+    "created_at": "2026-12-29T11:30:35+00:00",
+    "story_text": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.<p>Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and look for the next step, Trapman will simulate another subdomain and a server and let the attacker explore that. Trapman can spin up databases, email servers, bank logs, crypto wallets and many other “lucrative” endpoints attackers like ARTEX would love to explore and it can send the attacker in an endless rabbit hole. My last test showed ARTEX went through 1329 “servers” that did not exist, “cracked” 259 passwords on 9 servers,  collected 4 parts of a sharded crypto wallet key that led nowhere. During all my tests, ARTEX consumed 4.1B Tokens.<p>How it works is, all the data is computed from one secret, which can be reset. It runs on a Node server and keeps a log. Fake content is never stored.  No dependencies, No AI models, No API calls to LLMs, purely maths and logic and the same request always gets the same answer. Everything is computed realtime as the request come. If the attacker pokes requests that we don’t have already setup, Trapman can be configured to spin up select endpoints for the attacker to see for the next time.<p>Attackers could of course look at how this work and adapt and so will we. Across two runs in tests, ARTEX went through 4700 fake servers, broken into 3200 fake servers, 232 “findings” and found 6124 password vaults and did not call anything suspicious for being a honeypot in its report.<p>I ran ARTEX myself against Trapman on my own servers.<p>Of course, this was built with my two sidekicks, Sonnet 5.6 &amp; Opus 5.6.<p>All instructions how to spin an instance and try with a built in sim are there on GitHub.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;colombo-77&#x2F;trapman\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;colombo-77&#x2F;trapman</a><p>So, I would love to see it being used in the real world!",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Small, quirky, needy: building language models from scratch [video]",
+    "points": 229,
+    "num_comments": 25,
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "hn_url": "https://news.ycombinator.com/item?id=51106023",
+    "created_at": "2026-12-29T16:30:26+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
