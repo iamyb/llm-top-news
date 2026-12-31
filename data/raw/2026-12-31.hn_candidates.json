@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "NIST – Cryptographic Algorithm Transitions",
+    "points": 150,
+    "num_comments": 48,
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "hn_url": "https://news.ycombinator.com/item?id=51125724",
+    "created_at": "2026-12-30T22:47:32+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Ladybird is now available for Windows",
+    "points": 846,
+    "num_comments": 426,
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "hn_url": "https://news.ycombinator.com/item?id=51120999",
+    "created_at": "2026-12-30T16:50:14+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+    "points": 70,
+    "num_comments": 19,
+    "url": "https://arxiv.org/abs/2612.40127",
+    "hn_url": "https://news.ycombinator.com/item?id=51125566",
+    "created_at": "2026-12-30T22:34:47+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "points": 656,
+    "num_comments": 137,
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "hn_url": "https://news.ycombinator.com/item?id=51120884",
+    "created_at": "2026-12-30T16:38:29+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "points": 96,
+    "num_comments": 27,
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51125003",
+    "created_at": "2026-12-30T21:55:29+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "points": 66,
+    "num_comments": 12,
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51125212",
+    "created_at": "2026-12-30T22:09:49+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "How to Install Anubis on SteamOS",
+    "points": 26,
+    "num_comments": 12,
+    "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "hn_url": "https://news.ycombinator.com/item?id=51125868",
+    "created_at": "2026-12-30T23:00:52+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Down the USB-C rabbit hole",
+    "points": 284,
+    "num_comments": 168,
+    "url": "https://chuck.is/usb-c/",
+    "hn_url": "https://news.ycombinator.com/item?id=51121362",
+    "created_at": "2026-12-30T17:21:28+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "RSS is the best social media network/platform/protocol, here's why",
+    "points": 271,
+    "num_comments": 104,
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51123718",
+    "created_at": "2026-12-30T20:12:23+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "points": 358,
+    "num_comments": 118,
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "hn_url": "https://news.ycombinator.com/item?id=51120843",
+    "created_at": "2026-12-30T16:34:35+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Terminal Graphics Kit",
+    "points": 89,
+    "num_comments": 43,
+    "url": "https://www.tgk.dev/",
+    "hn_url": "https://news.ycombinator.com/item?id=51123381",
+    "created_at": "2026-12-30T19:51:05+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "points": 112,
+    "num_comments": 31,
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "hn_url": "https://news.ycombinator.com/item?id=51125217",
+    "created_at": "2026-12-30T22:10:02+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+    "points": 80,
+    "num_comments": 50,
+    "url": "https://massr.net/maths/two-synthetic-rh/",
+    "hn_url": "https://news.ycombinator.com/item?id=51123175",
+    "created_at": "2026-12-30T19:38:51+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "My Dinner with Rasputin (1924)",
+    "points": 52,
+    "num_comments": 21,
+    "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+    "hn_url": "https://news.ycombinator.com/item?id=51122861",
+    "created_at": "2026-12-30T19:16:23+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "A list of websites that are closed for the holidays",
+    "points": 365,
+    "num_comments": 215,
+    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "hn_url": "https://news.ycombinator.com/item?id=51117176",
+    "created_at": "2026-12-30T10:37:45+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Past Imperfect: The art of telling the full story",
+    "points": 38,
+    "num_comments": 5,
+    "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+    "hn_url": "https://news.ycombinator.com/item?id=51122943",
+    "created_at": "2026-12-30T19:22:42+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "A Forge for Fossil Repositories",
+    "points": 9,
+    "num_comments": 4,
+    "url": "https://zeitforge.app/r/dmestas/quarry",
+    "hn_url": "https://news.ycombinator.com/item?id=51125759",
+    "created_at": "2026-12-30T22:50:20+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Debunking the cats vs. snakes response time myth",
+    "points": 102,
+    "num_comments": 75,
+    "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "hn_url": "https://news.ycombinator.com/item?id=51119282",
+    "created_at": "2026-12-30T14:28:52+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "points": 52,
+    "num_comments": 26,
+    "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "hn_url": "https://news.ycombinator.com/item?id=51122864",
+    "created_at": "2026-12-30T19:16:35+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Surging electricity investment is transforming life in the global south",
+    "points": 101,
+    "num_comments": 149,
+    "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+    "hn_url": "https://news.ycombinator.com/item?id=51115743",
+    "created_at": "2026-12-30T07:44:12+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.economist.com&#x2F;business&#x2F;2026&#x2F;12&#x2F;29&#x2F;surging-electricity-investment-is-transforming-life-in-the-global-south\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.economist.com&#x2F;business&#x2F;2026&#x2F;12&#x2F;29&#x2F;sur...</a>",
+    "matched_keywords": []
+  }
+]
