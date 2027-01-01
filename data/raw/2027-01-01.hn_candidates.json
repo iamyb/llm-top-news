@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "points": 473,
+    "num_comments": 110,
+    "url": "https://river.ai/river-1-base",
+    "hn_url": "https://news.ycombinator.com/item?id=51136885",
+    "created_at": "2026-12-31T18:35:42+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "points": 79,
+    "num_comments": 42,
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "hn_url": "https://news.ycombinator.com/item?id=51139415",
+    "created_at": "2026-12-31T22:05:10+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Claude Sift Beacon Evidence",
+    "points": 577,
+    "num_comments": 528,
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "hn_url": "https://news.ycombinator.com/item?id=51134890",
+    "created_at": "2026-12-31T16:22:24+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><a href=\"https:&#x2F;&#x2F;www.tomshardware.com&#x2F;tech-industry&#x2F;cyber-security&#x2F;claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers\" rel=\"nofollow\">https:&#x2F;&#x2F;www.tomshardware.com&#x2F;tech-industry&#x2F;cyber-security&#x2F;cl...</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Open Problems in History",
+    "points": 45,
+    "num_comments": 15,
+    "url": "https://historyproblems.com/about",
+    "hn_url": "https://news.ycombinator.com/item?id=51139625",
+    "created_at": "2026-12-31T22:28:34+00:00",
+    "story_text": "The list is at <a href=\"https:&#x2F;&#x2F;historyproblems.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;historyproblems.com&#x2F;</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Grok 5",
+    "points": 566,
+    "num_comments": 402,
+    "url": "https://spacexsi.com/news/grok-5",
+    "hn_url": "https://news.ycombinator.com/item?id=51138528",
+    "created_at": "2026-12-31T20:43:39+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "points": 115,
+    "num_comments": 73,
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "hn_url": "https://news.ycombinator.com/item?id=51139671",
+    "created_at": "2026-12-31T22:33:02+00:00",
+    "story_text": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &#x2F; CLAUDE.md) is being written that causes other agents to enforce this.<p>I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6<p>Pretty much untrustable now... Maybe I&#x27;ll switch to codex.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+    "points": 33,
+    "num_comments": 0,
+    "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+    "hn_url": "https://news.ycombinator.com/item?id=51139488",
+    "created_at": "2026-12-31T22:13:04+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Fil-C Forks",
+    "points": 40,
+    "num_comments": 1,
+    "url": "https://fil-c.org/forks",
+    "hn_url": "https://news.ycombinator.com/item?id=51139180",
+    "created_at": "2026-12-31T21:41:33+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "points": 1264,
+    "num_comments": 449,
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "hn_url": "https://news.ycombinator.com/item?id=51133672",
+    "created_at": "2026-12-31T15:01:25+00:00",
+    "story_text": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902</a><p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332</a>",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "No One Knows What's Coming",
+    "points": 39,
+    "num_comments": 23,
+    "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+    "hn_url": "https://news.ycombinator.com/item?id=51138678",
+    "created_at": "2026-12-31T21:00:27+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Good Alternatives to Claude?",
+    "points": 60,
+    "num_comments": 29,
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "hn_url": "https://news.ycombinator.com/item?id=51139409",
+    "created_at": "2026-12-31T22:05:00+00:00",
+    "story_text": "OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I <i>really</i> liked Opus 5.5 in the first month or two when it came out, but it&#x27;s now borderline unusable; it makes too many weird changes on its own, for &quot;safety&quot; or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that&#x27;s without getting into the recent privacy breaches.<p>Astra is currently ... <i>OK</i>, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+    "points": 47,
+    "num_comments": 10,
+    "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+    "hn_url": "https://news.ycombinator.com/item?id=51138194",
+    "created_at": "2026-12-31T20:11:10+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "\"Good Enough\" Local Inference on Mac",
+    "points": 238,
+    "num_comments": 144,
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "hn_url": "https://news.ycombinator.com/item?id=51132881",
+    "created_at": "2026-12-31T14:04:36+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+    "points": 20,
+    "num_comments": 1,
+    "url": "https://alexalejandre.com/interviews/doug-moen/",
+    "hn_url": "https://news.ycombinator.com/item?id=51134572",
+    "created_at": "2026-12-31T16:03:25+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Nimony 6.0.0 – The final evolution of Nim",
+    "points": 141,
+    "num_comments": 39,
+    "url": "https://nimony.org/version_6_0_0.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51135159",
+    "created_at": "2026-12-31T16:39:45+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "points": 278,
+    "num_comments": 112,
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "hn_url": "https://news.ycombinator.com/item?id=51138850",
+    "created_at": "2026-12-31T21:12:35+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+    "points": 82,
+    "num_comments": 16,
+    "url": "https://orlp.net/blog/anchorsort/",
+    "hn_url": "https://news.ycombinator.com/item?id=51137522",
+    "created_at": "2026-12-31T19:20:25+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Performance Prompts",
+    "points": 298,
+    "num_comments": 52,
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51131787",
+    "created_at": "2026-12-31T12:15:39+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "points": 11,
+    "num_comments": 0,
+    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "hn_url": "https://news.ycombinator.com/item?id=51139410",
+    "created_at": "2026-12-31T22:05:00+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Niri 26.12 Released",
+    "points": 173,
+    "num_comments": 77,
+    "url": "https://lwn.net/Articles/1117144/",
+    "hn_url": "https://news.ycombinator.com/item?id=51133629",
+    "created_at": "2026-12-31T14:58:42+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  }
+]
