@@ -1,0 +1,222 @@
+[
+  {
+    "source": "hn",
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "points": 124,
+    "num_comments": 152,
+    "url": "https://news.ycombinator.com/item?id=51147014",
+    "hn_url": "https://news.ycombinator.com/item?id=51147014",
+    "created_at": "2027-01-01T14:12:19+00:00",
+    "story_text": "If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.<p>Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there&#x27;s talk of banning open weight models and then there&#x27;s the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.<p>With all of that in mind, what tools and models are you using to avoid vendor lock in?",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "TRELLIS.3",
+    "points": 629,
+    "num_comments": 215,
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "hn_url": "https://news.ycombinator.com/item?id=51148915",
+    "created_at": "2027-01-01T17:06:58+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "points": 139,
+    "num_comments": 89,
+    "url": "https://ooopsie.dev/",
+    "hn_url": "https://news.ycombinator.com/item?id=51146566",
+    "created_at": "2027-01-01T13:29:19+00:00",
+    "story_text": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired...<p>AI Disclaimer: site was written with heavy AI assistance (<a href=\"https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie\" rel=\"nofollow\">https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie</a> has more details)",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+    "points": 125,
+    "num_comments": 36,
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "hn_url": "https://news.ycombinator.com/item?id=51151577",
+    "created_at": "2027-01-01T20:14:16+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "points": 101,
+    "num_comments": 24,
+    "url": "https://arxiv.org/abs/2612.49265",
+    "hn_url": "https://news.ycombinator.com/item?id=51152038",
+    "created_at": "2027-01-01T20:54:03+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "What if the bottleneck is software demand, not supply?",
+    "points": 434,
+    "num_comments": 423,
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "hn_url": "https://news.ycombinator.com/item?id=51147917",
+    "created_at": "2027-01-01T15:43:02+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "localhost has automatic subdomains",
+    "points": 844,
+    "num_comments": 193,
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "hn_url": "https://news.ycombinator.com/item?id=51146184",
+    "created_at": "2027-01-01T12:46:10+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+    "points": 37,
+    "num_comments": 2,
+    "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+    "hn_url": "https://news.ycombinator.com/item?id=51148809",
+    "created_at": "2027-01-01T16:58:18+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "We got a copy of a scammer's computer drive",
+    "points": 38,
+    "num_comments": 8,
+    "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51142435",
+    "created_at": "2027-01-01T03:22:05+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "points": 289,
+    "num_comments": 80,
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "hn_url": "https://news.ycombinator.com/item?id=51150413",
+    "created_at": "2027-01-01T18:48:35+00:00",
+    "story_text": "I&#x27;ve been using Travis CI for a while now. Yesterday I got this notification:<p>Dear Customer,<p>First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI&#x2F;CD solutions.<p>The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI&#x2F;CD platform.<p>The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: What hidden gems did you ship in 2026?",
+    "points": 48,
+    "num_comments": 107,
+    "url": "https://news.ycombinator.com/item?id=51144935",
+    "hn_url": "https://news.ycombinator.com/item?id=51144935",
+    "created_at": "2027-01-01T10:08:26+00:00",
+    "story_text": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped.<p>That&#x27;s unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months.<p>So this thread is for people to shout about any lesser-known projects that sunk off &#x2F;newest without troubling the front page. Show me your hidden gems!",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Weirdstuff Warehouse Reopens",
+    "points": 29,
+    "num_comments": 5,
+    "url": "https://weirdstuff.com/",
+    "hn_url": "https://news.ycombinator.com/item?id=51152947",
+    "created_at": "2027-01-01T22:17:40+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "The frustrations of Show HN in the AI age",
+    "points": 268,
+    "num_comments": 168,
+    "url": "https://timjansen.id/p/feed/post/21",
+    "hn_url": "https://news.ycombinator.com/item?id=51147905",
+    "created_at": "2027-01-01T15:42:20+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "points": 242,
+    "num_comments": 85,
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "hn_url": "https://news.ycombinator.com/item?id=51148557",
+    "created_at": "2027-01-01T16:38:30+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Italian Radio 1983: A technical discussion",
+    "points": 28,
+    "num_comments": 3,
+    "url": "https://nihilarity.com/reconstructing-rock-time/",
+    "hn_url": "https://news.ycombinator.com/item?id=51147904",
+    "created_at": "2027-01-01T15:42:15+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "2026 Letter",
+    "points": 42,
+    "num_comments": 4,
+    "url": "https://danwang.co/2026-letter/",
+    "hn_url": "https://news.ycombinator.com/item?id=51150548",
+    "created_at": "2027-01-01T18:57:19+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Print magazines worth supporting?",
+    "points": 58,
+    "num_comments": 92,
+    "url": "https://news.ycombinator.com/item?id=51149801",
+    "hn_url": "https://news.ycombinator.com/item?id=51149801",
+    "created_at": "2027-01-01T18:06:48+00:00",
+    "story_text": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "points": 375,
+    "num_comments": 796,
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "hn_url": "https://news.ycombinator.com/item?id=51146328",
+    "created_at": "2027-01-01T13:04:49+00:00",
+    "story_text": "Last time I posted this, 11\nmonths ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "6K Monitors",
+    "points": 36,
+    "num_comments": 38,
+    "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+    "hn_url": "https://news.ycombinator.com/item?id=51148415",
+    "created_at": "2027-01-01T16:26:24+00:00",
+    "story_text": "",
+    "matched_keywords": []
+  },
+  {
+    "source": "hn",
+    "title": "BigTime – Characterizing Large Time Service Providers",
+    "points": 17,
+    "num_comments": 0,
+    "url": "https://dl.acm.org/doi/abs/10.1145/3856960",
+    "hn_url": "https://news.ycombinator.com/item?id=51147715",
+    "created_at": "2027-01-01T15:22:35+00:00",
+    "story_text": "Related: <i>Microsoft Windows woefully behind the times at keeping time</i> - <a href=\"https:&#x2F;&#x2F;www.theregister.com&#x2F;offbeat&#x2F;2026&#x2F;12&#x2F;31&#x2F;microsoft-windows-woefully-behind-the-times-at-keeping-time&#x2F;5313847\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theregister.com&#x2F;offbeat&#x2F;2026&#x2F;12&#x2F;31&#x2F;microsoft-win...</a>",
+    "matched_keywords": []
+  }
+]
